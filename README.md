@@ -1,4 +1,4 @@
-## Hi there 👋
+## weeks of programming can save you hours of planning
 
 <!--
 **jiminianX/jiminianX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
